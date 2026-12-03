@@ -24,7 +24,7 @@ One task, real research, captured result. The session is not done until the thin
    hit=$(capture find <id>); sed -i "/| <id> |/s/^- \[ \] /- [x] /" "${hit%%:*}"
    ```
    Not done — say why, and capture the follow-up as a new task (`capture -t "<next action>"`). Never flip a box the user has not seen closed.
-8. Reply: the answer, the note path, and the task's new state (`[x]` or the follow-up id).
+8. Reply: the answer, the note path, and the task's new state (`[x]` or the follow-up id). Then stop: a second task needs the user to ask for one.
 
 ## Check before replying
 
